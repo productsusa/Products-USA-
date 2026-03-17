@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products USA | Official Site</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-blue: #0a192f;
+            --accent-gold: #c5a059;
+            --text-light: #f8f9fa;
+            --bg-gray: #f4f4f4;
+            --text-on-flag: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-gray);
+            display: flex;
+            min-height: 100vh;
+        }
+
+        /* --- Side Menu --- */
+        nav {
+            width: 250px;
+            background-color: var(--primary-blue);
+            color: white;
+            padding: 2rem 1rem;
+            position: fixed;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            z-index: 10;
+        }
+
+        nav h3 {
+            color: var(--accent-gold);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 1rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-gold);
+            padding-left: 10px;
+        }
+
+        /* --- Main Content --- */
+        main {
+            margin-left: 250px;
+            width: calc(100% - 250px);
+            padding: 0;
+        }
+
+        /* --- Top Contact Bar --- */
+        .top-bar {
+            background: white;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #ddd;
+            font-size: 0.9rem;
+            position: relative;
+            z-index: 5;
+        }
+
+        .top-bar .contact-items {
+            display: flex;
+            gap: 20px;
+            font-weight: bold;
+            color: var(--primary-blue);
+        }
+
+        .top-bar a {
+            color: #e1306c;
+            text-decoration: none;
+        }
+
+        /* --- Hero Section with USA Flag --- */
+        .hero {
+            background-image: url('https://upload.wikimedia.org/wikipedia/en/a/a4/Flag_of_the_United_States.svg');
+            background-size: cover;
+            background-position: center;
+            padding: 140px 40px;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.6);
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 5.5rem;
+            font-weight: 900;
+            color: white;
+            position: relative;
+            z-index: 2;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.5);
+        }
+
+        .hero p {
+            font-size: 1.8rem;
+            color: var(--accent-gold);
+            font-weight: 700;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* --- Products Section --- */
+        .products-section {
+            padding: 80px 40px;
+            background: white;
+        }
+
+        .section-title {
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+            border-left: 6px solid var(--accent-gold);
+            padding-left: 20px;
+            color: var(--primary-blue);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            padding: 30px;
+            background: #fdfdfd;
+            border: 1px solid #eee;
+            border-radius: 12px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            border-color: var(--accent-gold);
+        }
+
+        /* --- Footer --- */
+        footer {
+            background: var(--primary-blue);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .footer-content h3 {
+            color: var(--accent-gold);
+            margin-bottom: 20px;
+        }
+
+        .footer-info {
+            line-height: 2;
+            font-size: 1.1rem;
+        }
+
+        .footer-info a {
+            color: white;
+            text-decoration: underline;
+        }
+
+        .address-tag {
+            margin-top: 15px;
+            display: block;
+            color: #ccc;
+            font-style: normal;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav { width: 100%; height: auto; position: relative; }
+            main { margin-left: 0; width: 100%; }
+            .hero h1 { font-size: 3rem; }
+            .top-bar { flex-direction: column; gap: 10px; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h3>Products USA</h3>
+        <a href="#home">Home</a>
+        <a href="#products">Our Products</a>
+        <a href="#contact">Contact Support</a>
+    </nav>
+
+    <main>
+        <div class="top-bar">
+            <span>252 Montrose Drive, Atlanta</span>
+            <div class="contact-items">
+                <span>📞 +1 (404) 444-1262</span>
+                <a href="https://instagram.com" target="_blank">Instagram</a>
+            </div>
+        </div>
+
+        <section class="hero" id="home">
+            <h1>PRODUCTS USA</h1>
+            <p>Our excellence is our feature</p>
+        </section>
+
+        <section class="products-section" id="products">
+            <h2 class="section-title">Industrial Excellence</h2>
+            <div class="grid">
+                <div class="product-card">
+                    <h4>Premium Parts</h4>
+                    <p>Standard-setting quality for national distribution.</p>
+                </div>
+                <div class="product-card">
+                    <h4>Elite Equipment</h4>
+                    <p>Engineered for maximum durability in American industry.</p>
+                </div>
+                <div class="product-card">
+                    <h4>Logistics Solutions</h4>
+                    <p>Moving your business forward with precision and speed.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer id="contact">
+            <div class="footer-content">
+                <h3>Contact Our Atlanta Office</h3>
+                <div class="footer-info">
+                    <p>Phone: <strong>+1 (404) 444-1262</strong></p>
+                    <p>Follow Us: <a href="https://instagram.com" target="_blank">@ProductsUSA_Instagram</a></p>
+                    <address class="address-tag">
+                        252 Montrose Drive, Atlanta, GA
+                    </address>
+                </div>
+                <p style="margin-top: 30px; font-size: 0.8rem; opacity: 0.6;">
+                    © 2026 Products USA. Quality You Can Trust.
+                </p>
+            </div>
+        </footer>
+    </main>
+
+</body>
+</html>
